@@ -1,0 +1,20 @@
+{
+  "model": "XGBoost baseline",
+  "train_rows": 804110,
+  "val_rows": 40282,
+  "val_date_start": "2015-06-20",
+  "val_date_end": "2015-07-31",
+  "MAE": 746.8,
+  "MAPE_pct": 12.02,
+  "RMSPE": 0.1725,
+  "top_features": {
+    "Promo": 0.15700000524520874,
+    "Promo2SinceYear": 0.09470000118017197,
+    "Promo2": 0.09099999815225601,
+    "CompetitionDistance": 0.08829999715089798,
+    "Assortment": 0.08020000159740448,
+    "CompetitionOpenSinceYear": 0.07410000264644623,
+    "Store": 0.06989999860525131,
+    "CompetitionOpenSinceMonth": 0.06830000132322311
+  }
+}

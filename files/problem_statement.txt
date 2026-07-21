@@ -1,0 +1,39 @@
+Problem Statement
+
+Title: End-to-End Demand Forecasting Pipeline on AWS using SageMaker AutoML
+
+Problem Statement:
+Set up a minimal AWS ML environment and use it to build, evaluate, and deploy a demand forecasting model on a public retail/sales dataset - going from raw data to a callable API endpoint.
+
+Scope / What this covers:
+
+AWS setup: S3 (data storage), IAM (access),
+SageMaker Studio + Autopilot/Canvas (AutoML training),
+Model Registry,
+SageMaker endpoint (deployment).
+
+ML problem: Pick a public dataset (e.g., Walmart/Rossmann/Kaggle demand forecasting sets), run it through SageMaker AutoML (V2 API, since time-series needs it), compare candidate models on the leaderboard, select and deploy the best one.
+
+API exposure: Wrap the deployed model endpoint via API Gateway so it's callable like a real service — ties directly into "hosting APIs" from Option 1.
+Stretch goal (if time permits): Add basic request/response logging or tracing (lightweight OTel/Langfuse-style instrumentation) around the API calls.
+
+Deliverables:
+
+A working forecasting model deployed on SageMaker, callable via an API Gateway endpoint.
+A short writeup/demo: dataset, approach, model comparison, what AWS services were used and why, and lessons learned about the AWS ML ecosystem.
+Reusable notes/checklist on AWS setup steps (useful if we later stand up Renuity infra in AWS for real).
+
+Timeline (2 weeks):
+
+Week 1: AWS environment setup (S3, IAM, SageMaker access) + dataset selection + first AutoML run.
+Week 2: Model selection, deployment, API Gateway wiring, writeup/demo.
+
+
+Plan:
+Build a demand forecasting model using SageMaker AutoML on AWS, deploy it behind an API Gateway endpoint, and add basic logging/tracing around the API calls so we get a taste of observability too.
+
+Roughly:
+
+- AWS side: Set up S3, IAM, SageMaker Studio — basically a mini version of what we'd need for Renuity later. Good hands-on exposure to the ecosystem.
+- ML side: Pick a public demand forecasting dataset, run it through SageMaker's AutoML (Autopilot/Canvas), compare the model candidates it spits out, and deploy the best one.
+- API + observability: Expose the model via API Gateway so it's callable like a real service, and instrument the calls with some lightweight tracing/logging (OTel-style, maybe even try Langfuse if it fits) — not a deep dive, just enough to see what request/response tracing looks like in practice.
